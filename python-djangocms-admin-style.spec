@@ -3,7 +3,7 @@
 
 Name:		python-djangocms-admin-style
 Version:	3.3.1
-Release:	1
+Release:	2
 Source0:	https://files.pythonhosted.org/packages/source/d/%{module}/%{module}-%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Summary:	A Django Theme tailored to the needs of django CMS
 URL:		https://pypi.org/project/djangocms-admin-style/
